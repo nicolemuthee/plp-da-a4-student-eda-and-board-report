@@ -1,14 +1,13 @@
-# Duka Electronics interactive dashboard
+# Duka Electronics interactive sales dashboard
 
-**Interactive dashboard:** Open [`dashboard.html`](dashboard.html) after downloading the repository, or publish it with GitHub Pages.
+**Dashboard:** [Open the interactive dashboard](https://nicolemuthee.github.io/plp-da-a4-student-eda-and-board-report/dashboard.html) after GitHub Pages is enabled.
 
-The dashboard includes total revenue, distinct order count and average order value; a date-range filter; a sales-channel dropdown; a monthly revenue trend; sorted branch and product revenue bars; insight titles; and a source note. It uses the PLP practical colours `#8E0000` and `#0BA184`.
+The dashboard includes total revenue, distinct order count and average order value scorecards; a date-range control; a channel dropdown; a monthly revenue trend; and sorted branch and product revenue bars. It uses the PLP practical colours `#8E0000` and `#0BA184`.
 
-## Dashboard evidence
+## Evidence screenshots
 
-![Scorecards and monthly trend](figures/dashboard_1.png)
-
-![Branch and product breakdowns](figures/dashboard_2.png)
+- `figures/dashboard_1.png` — scorecards and monthly trend.
+- `figures/dashboard_2.png` — branch and product breakdowns.
 
 ## Data and definitions
 
@@ -16,8 +15,7 @@ The dashboard includes total revenue, distinct order count and average order val
 - Revenue: `quantity × unit_price`.
 - Orders: distinct `order_id` count.
 - Average order value: total revenue divided by distinct orders.
-- The dashboard filters all scorecards and charts by the selected date range and channel.
 
-## Publish
+## Publish with GitHub Pages
 
-Enable GitHub Pages for the repository (Settings → Pages → Deploy from a branch → `main` → `/ (root)`). The dashboard will then be available at `https://nicolemuthee.github.io/plp-da-a4-student-eda-and-board-report/dashboard.html`.
+In the repository, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then Save. The dashboard link above will work once deployment completes.
