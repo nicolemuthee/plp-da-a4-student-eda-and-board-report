@@ -998,3 +998,4 @@ order_id,order_date,branch,product,quantity,channel,unit_price,revenue
 1997,2026-03-06,Nairobi,Tablet,2,Phone order,28000,56000
 1998,2026-01-20,Nairobi,Laptop,3,Online,65000,195000
 1999,2026-03-02,Nairobi,Headphones,2,In-store,2500,5000
+2000,2026-01-30,Nakuru,Charger,4,In-store,1200,4800
