@@ -6,8 +6,11 @@ The dashboard includes total revenue, distinct order count and average order val
 
 ## Evidence screenshots
 
-- `figures/dashboard_1.png` — scorecards and monthly trend.
-- `figures/dashboard_2.png` — branch and product breakdowns.
+![Dashboard scorecards and monthly trend](figures/dashboard_1.png)
+
+![Branch and product breakdowns](figures/dashboard_2.png)
+
+The repository workflow generates both PNG screenshots and `student_performance.csv` automatically after a push. You can also rebuild them locally with `python generate_data.py` followed by `python build_dashboard.py`.
 
 ## Data and definitions
 
